@@ -519,8 +519,10 @@ The v2 experiment is the empirical core of the author's undergraduate thesis
 at Wuhan University. The thesis draws on the social psychology of survey
 response to describe the structural errors of synthetic respondents (item
 relations that are tighter than in the human data), to trace them to their
-sources with the factorial design (answer history for the gender battery,
-little of it for the trust battery), and to ask what checks public agencies
+sources with the factorial design (answer history for the gender battery;
+mostly bias already present without history for the trust and ISSP
+batteries), to test with a preregistered wording experiment whether the model
+organizes item relations by surface wording, and to ask what checks public agencies
 and research institutions should run before using simulated respondents in
 survey work. The research questions, design, chapter outline mapped to the scripts and
 outputs in this repository, results so far, and remaining work are in
